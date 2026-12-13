@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IY AGENCY – Digitalstudio aus Gütersloh</title>
-<meta name="description" content="IY AGENCY aus Gütersloh: Content, Meta Ads, Websites, Shopify-Shops, Apps sowie Hochzeits-, Tauf- und Eventfilme. Feste Preise, ein Ansprechpartner.">
+<title>IY AGENCY Gütersloh – Werbeagentur, Webdesign & Hochzeitsvideo</title>
+<meta name="description" content="IY AGENCY aus Gütersloh: Werbeagentur für Social-Media-Content und Meta Ads, Webdesign, Shopify-Shops, Apps sowie Hochzeitsvideos und Fotoshootings in OWL. Festpreise, ein Ansprechpartner.">
 <meta name="theme-color" content="#0A0A0A">
 <meta property="og:title" content="IY AGENCY – Digitalstudio aus Gütersloh">
 <meta property="og:description" content="Content, Meta Ads, Websites, Shops, Apps und Hochzeitsfilme. Festpreise, ein Ansprechpartner, Antwort in 24 Stunden.">
@@ -550,7 +550,7 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
 
 /* FOOTER */
 .foot{padding:clamp(60px,8vw,110px) 0 26px;background:var(--ink);color:var(--bone);position:relative;z-index:1}
-.fc{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:30px}
+.fc{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));gap:30px}
 .fc nav{display:grid;gap:10px;align-content:start}.fc nav a{text-decoration:none;opacity:.75;width:max-content}.fc nav a:hover{opacity:1}
 .fbig{font:600 clamp(60px,17.6vw,340px)/.8 "Inter Tight";letter-spacing:-.075em;white-space:nowrap;margin-top:clamp(60px,8vw,120px);background:linear-gradient(100deg,#5d5d5b 0%,#f4f2ee 28%,#8a8984 45%,#fff 60%,#5c5b58 82%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-top:.1em;transition:background-position 2s var(--e)}
 .fbig:hover{background-position:100% 0}
@@ -953,6 +953,7 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
     <div class="fc">
       <div style="display:grid;gap:14px;align-content:start"><p class="d3" style="font-size:clamp(28px,2.6vw,40px)">Marken, die <em>bleiben.</em></p><p class="mu" style="max-width:34ch">Digitalstudio aus Gütersloh für Content, Ads, Web, Shops, Apps und Hochzeiten.</p></div>
       <nav aria-label="Leistungen" id="fLeist"><span class="mono mu">Leistungen</span></nav>
+      <nav aria-label="Regional"><span class="mono mu">In Gütersloh &amp; OWL</span><a href="/hochzeitsvideograf-guetersloh/">Hochzeitsvideo Gütersloh</a><a href="/fotoshooting-guetersloh/">Fotoshooting Gütersloh</a><a href="/webdesign-guetersloh/">Webdesign Gütersloh</a><a href="/werbeagentur-guetersloh/">Werbeagentur Gütersloh</a><a href="/shopify-shop-erstellen-lassen/">Shopify-Shop</a><a href="/app-entwickeln-lassen/">App-Entwicklung</a></nav>
       <nav aria-label="Studio"><span class="mono mu">Studio</span><a href="#ueber-mich">Über mich</a><a href="#team">Team</a><a href="#planer">Projekt-Planer</a><a href="#arbeitsweise">Arbeitsweise</a><a href="#preise">Preise</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a></nav>
       <nav aria-label="Kontakt"><span class="mono mu">Kontakt</span><a href="tel:+491704054473">+49 170 4054473</a><span class="mu">Astridstraße 95<br>33335 Gütersloh</span><a href="mailto:kontakt.iyagency@gmail.com">kontakt.iyagency@gmail.com</a><a href="https://wa.me/491704054473">WhatsApp</a></nav>
     </div>
@@ -966,7 +967,7 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
 </footer>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"IY AGENCY","founder":{"@type":"Person","name":"Ilyamo Yousef"},"description":"Content, Meta Ads, Websites, Shopify-Shops, Apps sowie Hochzeits-, Tauf- und Eventfilme.","telephone":"+49 170 4054473","email":"kontakt.iyagency@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Astridstraße 95","postalCode":"33335","addressLocality":"Gütersloh","addressCountry":"DE"},"areaServed":["DE","AT","CH"],"priceRange":"349 € – 3.900 €"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"IY AGENCY","founder":{"@type":"Person","name":"Ilyamo Yousef"},"description":"Content, Meta Ads, Websites, Shopify-Shops, Apps sowie Hochzeits-, Tauf- und Eventfilme.","telephone":"+49 170 4054473","email":"kontakt.iyagency@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Astridstraße 95","postalCode":"33335","addressLocality":"Gütersloh","addressCountry":"DE"},"areaServed":["Gütersloh","Bielefeld","Rheda-Wiedenbrück","Verl","Harsewinkel","Paderborn","Ostwestfalen-Lippe","DE","AT","CH"],"url":"https://iyagency.de/","@id":"https://iyagency.de/#business","priceRange":"349 € – 3.900 €"}
 </script>
 <script src="lenis.min.js" defer></script>
 <script>
@@ -1149,7 +1150,7 @@ const views = { home: $("#v-home"), detail, about: $("#v-about"), team: $("#v-te
 let current = "home", curKey = "", firstRoute = true;
 const curtain = $("#cur-t"), curL = $("#cur-l");
 const resolve = h => BYKEY[h] ? ["detail", BYKEY[h].name] : h === "team" ? ["team", "Team"] : h === "ueber-mich" ? ["about", "Über mich"] : ["home", "IY AGENCY"];
-const TITLE = { home: "IY AGENCY – Digitalstudio aus Gütersloh", about: "Über mich – Ilyamo Yousef | IY AGENCY", team: "Unser Team – IY AGENCY" };
+const TITLE = { home: "IY AGENCY Gütersloh – Werbeagentur, Webdesign & Hochzeitsvideo", about: "Über mich – Ilyamo Yousef | IY AGENCY", team: "Unser Team – IY AGENCY" };
 const apply = (h, v) => {
   if (v === "detail" && (curKey !== h || current !== "detail")) { renderDetail(BYKEY[h]); curKey = h; }
   Object.entries(views).forEach(([k, el]) => el.classList.toggle("on", k === v)); current = v;
