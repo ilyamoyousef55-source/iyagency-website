@@ -10,7 +10,8 @@
 <meta property="og:description" content="Content, Meta Ads, Websites, Shops, Apps und Hochzeitsfilme. Festpreise, ein Ansprechpartner, Antwort in 24 Stunden.">
 <link rel="canonical" href="https://iyagency.de/">
 <meta property="og:url" content="https://iyagency.de/">
-<meta property="og:image" content="https://iyagency.de/videos/websites.jpg">
+<meta property="og:image" content="https://iyagency.de/og-iy-agency.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="IY AGENCY – Marken, die bleiben."><meta name="twitter:card" content="summary_large_image"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23ECE8E1' text-anchor='middle' letter-spacing='-2'%3EIY%3C/text%3E%3Ccircle cx='51' cy='14' r='5' fill='%23FF5B1F'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/InterTight-6c70c77f.woff2" as="font" type="font/woff2" crossorigin>
@@ -142,7 +143,7 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add("js");try{if(location.hash||sessionStorage.getItem("iy"))document.documentElement.classList.add("seen");sessionStorage.setItem("iy","1")}catch(e){}</script>
 <style>
 :root{--ink:#0A0A0A;--ink2:#151514;--bone:#ECE8E1;--cream:#EFE5D6;--ember:#FF5B1F;--bg:#0A0A0A;--fg:#ECE8E1;--e:cubic-bezier(.2,.8,.2,1);--e2:cubic-bezier(.76,0,.24,1);--pad:max(4vw,18px)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -235,8 +236,8 @@ em,.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400
 /* curtain */
 #cur-t{position:fixed;inset:0;z-index:150;background:var(--ember);color:var(--ink);display:grid;place-items:center;transform:translateY(100%);pointer-events:none}
 #cur-t b{font:500 clamp(48px,9vw,140px)/1 "Inter Tight",sans-serif;letter-spacing:-.06em}
-#cur-t.cover{transform:none;transition:transform .7s var(--e2)}
-#cur-t.leave{transform:translateY(-100%);transition:transform .8s var(--e2)}
+#cur-t.cover{transform:none;transition:transform .45s var(--e2)}
+#cur-t.leave{transform:translateY(-100%);transition:transform .55s var(--e2)}
 
 .view{display:none}.view.on{display:block}
 
@@ -254,7 +255,7 @@ em,.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400
 .hs .row{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .hsteps{position:absolute;left:var(--pad);right:var(--pad);bottom:34px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .hsteps div{display:grid;gap:10px}
-.hsteps span{opacity:.4;transition:opacity .5s}
+.hsteps span{opacity:.6;transition:opacity .5s}
 .hsteps div.on span{opacity:1}
 .hsteps i{display:block;height:1px;background:#ffffff26;position:relative;overflow:hidden}
 .hsteps i>b{position:absolute;inset:0;background:var(--bone);transform-origin:left;transform:scaleX(0);will-change:transform}
@@ -275,7 +276,7 @@ em,.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400
 
 /* MANIFEST */
 .mani{font:500 clamp(30px,4.3vw,72px)/1.08 "Inter Tight",sans-serif;letter-spacing:-.045em;max-width:22ch}
-.mani .mw{opacity:.16;transition:opacity .4s}
+.mani .mw{opacity:.4;transition:opacity .4s}
 .mani .mw.on{opacity:1}
 .mani em{font-size:1.04em}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(70px,10vw,140px);border-top:1px solid #ffffff1f}
@@ -690,6 +691,12 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
 .skip{position:fixed;left:12px;top:-60px;z-index:300;background:var(--ember);color:var(--ink);padding:12px 16px;border-radius:10px}.skip:focus{top:12px}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.w>span{transform:none}[data-rv]{opacity:1;transform:none}}
+html:not(.js) #pre,.seen #pre{display:none}
+html:not(.js) [data-rv]{opacity:1;transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.nojs{padding:120px var(--pad) 60px;display:grid;gap:14px}
+.alt{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.f [aria-invalid=true]{border-color:var(--ember)!important}
 </style>
 </head>
 <body>
@@ -712,8 +719,9 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
   <nav class="nl" aria-label="Hauptnavigation"><a href="#leistungen">Leistungen</a><a href="#planer">Planer</a><a href="#preise">Preise</a><a href="#team">Team</a><a href="#ueber-mich">Über mich</a></nav>
   <div class="nr"><span class="mono clock" id="clock">Gütersloh</span><a class="lnk" href="#kontakt">Projekt starten</a><button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="menu">Menü</button></div>
 </header>
-<div class="menu" id="menu"><nav id="mnav" aria-label="Menü"></nav><div class="mf mono"><a href="tel:+491704054473" style="text-decoration:none">+49 170 4054473</a><span>Gütersloh, DE</span></div></div>
+<div class="menu" id="menu" inert><nav id="mnav" aria-label="Menü"></nav><div class="mf mono"><a href="tel:+491704054473" style="text-decoration:none">+49 170 4054473</a><span>Gütersloh, DE</span></div></div>
 
+<noscript><div class="nojs"><p class="d3">IY AGENCY – Digitalstudio aus Gütersloh</p><p>Für die volle Ansicht brauchst du JavaScript. Alle Leistungen und Preise findest du auch hier:</p><a href="/werbeagentur-guetersloh/">Werbeagentur</a><a href="/webdesign-guetersloh/">Webdesign</a><a href="/shopify-shop-erstellen-lassen/">Shopify-Shops</a><a href="/app-entwickeln-lassen/">Apps</a><a href="/hochzeitsvideograf-guetersloh/">Hochzeitsvideo</a><a href="/fotoshooting-guetersloh/">Fotoshooting</a></div></noscript>
 <!-- ================= START ================= -->
 <main class="view on" id="v-home">
 <section id="hero" data-bg="#0A0A0A" data-fg="#ECE8E1">
@@ -892,7 +900,6 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
         <div data-rv><span class="mono mu">04</span><h3>IY AGENCY</h3><p>Seit 2026 aus Gütersloh – mit einem digitalen Team im Rücken, für Unternehmen in Deutschland, Österreich und der Schweiz und für eure besonderen Tage. <a class="lnk" href="#team">Zum Team</a></p></div>
       </div>
       <div class="acta" data-rv><p class="d3">Lass uns <em>kennenlernen.</em></p><a class="btn fill" href="#kontakt"><span>Kostenloses Erstgespräch</span><span class="ar">→</span></a></div>
-      <p class="note">Entwurf: Bitte prüfe jede Aussage auf dieser Seite, bevor sie online geht.</p>
     </div>
   </section>
 </main>
@@ -920,7 +927,7 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
 </main>
 
 <!-- ================= KONTAKT ================= -->
-<section class="sec" id="kontakt" data-bg="#0A0A0A" data-fg="#ECE8E1" style="padding-bottom:clamp(60px,8vw,110px)">
+<section class="sec" id="kontakt" aria-label="Kontakt" data-bg="#0A0A0A" data-fg="#ECE8E1" style="padding-bottom:clamp(60px,8vw,110px)">
   <div class="cbig" aria-hidden="true"><div><span>Lass uns <em>reden</em> —</span><span>Lass uns <em>reden</em> —</span><span>Lass uns <em>reden</em> —</span><span>Lass uns <em>reden</em> —</span></div></div>
   <h2 class="d1 cmob" data-split>Lass uns<br><em>reden.</em></h2>
   <div class="wrap cg">
@@ -934,15 +941,15 @@ aside.psum .row2{border-bottom-color:#ffffff1a}
       <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><a class="orb mag" id="calBtn" href="https://wa.me/491704054473">Schreib<br>uns auf<br>WhatsApp</a></div>
     </div>
     <form id="form" novalidate>
-      <div class="f"><label for="name">Name *</label><input id="name" autocomplete="name" required><span class="err" id="e-name"></span></div>
-      <div class="f"><label for="email">E-Mail *</label><input id="email" type="email" autocomplete="email" required><span class="err" id="e-email"></span></div>
+      <div class="f"><label for="name">Name *</label><input id="name" aria-describedby="e-name" autocomplete="name" required><span class="err" id="e-name"></span></div>
+      <div class="f"><label for="email">E-Mail *</label><input id="email" aria-describedby="e-email" type="email" autocomplete="email" required><span class="err" id="e-email"></span></div>
       <div class="f"><label for="tel">Telefon</label><input id="tel" type="tel" autocomplete="tel"></div>
-      <div class="f"><label for="area">Bereich *</label><select id="area" required><option value="">Bitte wählen</option><option>Content</option><option>Meta Ads</option><option>Website</option><option>Shop</option><option>Hochzeit</option><option>Taufe / Verlobung / Event</option><option>App</option><option>Sonstiges</option></select><span class="err" id="e-area"></span></div>
+      <div class="f"><label for="area">Bereich *</label><select id="area" aria-describedby="e-area" required><option value="">Bitte wählen</option><option>Content</option><option>Meta Ads</option><option>Website</option><option>Shop</option><option>Hochzeit</option><option>Taufe / Verlobung / Event</option><option>App</option><option>Sonstiges</option></select><span class="err" id="e-area"></span></div>
       <div class="f"><label for="budget">Budget</label><select id="budget"><option value="">Noch offen</option><option>bis 500 €</option><option>500–1.000 €</option><option>1.000–2.500 €</option><option>2.500–5.000 €</option><option>über 5.000 €</option></select></div>
       <div class="f" id="eventRow" hidden><label for="date">Wunschtermin</label><input id="date" type="date"></div>
-      <div class="f full"><label for="text">Nachricht *</label><textarea id="text" required placeholder="Worum geht es, was ist dein Ziel?"></textarea><span class="err" id="e-text"></span></div>
-      <div class="f full"><label class="chk"><input id="privacy" type="checkbox" required> Ich habe die Datenschutzerklärung gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. *</label><span class="err" id="e-privacy"></span></div>
-      <div class="f full"><button class="btn fill" id="send" type="submit" style="justify-self:start"><span>Anfrage absenden</span><span class="ar">→</span></button></div>
+      <div class="f full"><label for="text">Nachricht *</label><textarea id="text" aria-describedby="e-text" required placeholder="Worum geht es, was ist dein Ziel?"></textarea><span class="err" id="e-text"></span></div>
+      <div class="f full"><label class="chk"><input id="privacy" aria-describedby="e-privacy" type="checkbox" required> Ich habe die Datenschutzerklärung gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. *</label><span class="err" id="e-privacy"></span></div>
+      <div class="f full alt" style="display:flex"><button class="btn fill" id="send" type="submit" ><span>Per WhatsApp anfragen</span><span class="ar">→</span></button><button class="lnk" id="sendMail" type="submit" style="border:0;cursor:pointer;min-height:44px;background-color:transparent">Lieber per E-Mail</button></div>
       <p class="msg" id="msg" role="status" aria-live="polite"></p>
     </form>
   </div>
@@ -992,7 +999,7 @@ const CATS = [
   steps:[["Ziel & Kennzahl","Tag 1","Wir legen fest, was eine Anfrage für dich wert ist und welche Kosten okay sind."],["Setup","Tag 2–4","Werbekonto, Pixel, Zielgruppen und Lead-Formular werden eingerichtet."],["Creatives","Tag 3–5","Die ersten Anzeigen-Varianten entstehen und gehen zur Freigabe an dich."],["Start & Lernphase","Woche 1–2","Kampagne läuft, Meta sammelt Daten, wir beobachten täglich."],["Optimieren","ab Woche 2","Schwache Anzeigen stoppen, starke skalieren, neue Varianten testen."],["Report","monatlich","Zahlen, Learnings und der Plan für den nächsten Monat."]],
   packs:[{n:"Meta Ads Leads",p:"590 €",u:"/ Monat",l:["Setup einmalig 490 €","6 neue Creatives pro Monat","Tests und Reporting"]},{n:"Growth All-in",p:"1.990 €",u:"/ Monat",l:["Content Pro und Meta Ads","Pflege deiner Landingpage","Ein Plan für alles"],hl:"Komplett"},{n:"KI-Creative-Pack",p:"490 €",u:"einmalig",l:["10 Werbe-Creatives","Video und Bild","Für Shops und Kampagnen"]}],
   note:"Netto. Das Werbebudget zahlst du direkt an Meta, zusätzlich zur Betreuung.",
-  faq:[["Wie viel Werbebudget brauche ich?","Das hängt von deinem Ziel ab. Wir rechnen es im Erstgespräch aus – mit einem Budget, das genug Daten für die Lernphase liefert, ohne dich zu überfordern."],["Wem gehört das Werbekonto?","Dir. Wir arbeiten mit Partnerzugriff. Wenn du kündigst, bleiben Konto, Daten und Zielgruppen bei dir."],["Wann sehe ich Ergebnisse?","Erste Anfragen kommen oft in den ersten Tagen. Belastbare Zahlen gibt es nach zwei bis vier Wochen Testphase."]]},
+  faq:[["Wie viel Werbebudget brauche ich?","Das hängt von deinem Ziel ab. Wir rechnen es im Erstgespräch aus – mit einem Budget, das genug Daten für die Lernphase liefert, ohne dich zu überfordern."],["Wem gehört das Werbekonto?","Dir. Wir arbeiten mit Partnerzugriff. Wenn du kündigst, bleiben Konto, Daten und Zielgruppen bei dir."],["Wann sehe ich Ergebnisse?","Wann erste Anfragen kommen, hängt von Angebot, Budget und Region ab. Belastbare Zahlen gibt es nach zwei bis vier Wochen Testphase."]]},
  {key:"websites",i:2,name:"Websites",short:"Websites & Landingpages",c:"#FFC400",on:"#0C0C0B",cdk:"#0C0C0B",tag:"Festpreis",from:"990 €",unit:"",
   title:"Websites, die Kunden bringen.",lead:"Schnelle, mobile Websites mit klarer Struktur und starken Texten – gefunden bei Google und in KI-Suchen wie ChatGPT.",
   facts:[["ab 990 €","Festpreis, keine Stundenzettel"],["2–4","Wochen bis zum Launch"],["100 %","mobil optimiert"]],
@@ -1002,7 +1009,7 @@ const CATS = [
   steps:[["Briefing","Tag 1","Ziele, Zielgruppe, Inhalte und Beispiele, die dir gefallen."],["Struktur & Texte","Woche 1","Seitenplan und Texte zur Freigabe."],["Design","Woche 1–2","Startseite im Design, danach alle weiteren Seiten."],["Umsetzung","Woche 2–3","Technik, Formulare, Tracking und mobile Feinarbeit."],["Check & Launch","Woche 3–4","Test auf allen Geräten, Rechtstexte prüfen lassen, Go-live."],["Wachstum","danach","Auf Wunsch SEO/GEO und Pflege im Monatsabo."]],
   packs:[{n:"Landingpage",p:"990 €",u:"",l:["Eine Seite inklusive Texte","Formular oder Termin","Mobil optimiert"]},{n:"Business-Website",p:"2.490 €",u:"",l:["Bis zu 6 Seiten","SEO-Grundlagen","Rechtstexte-Struktur"],hl:"Für KMU"},{n:"SEO + GEO",p:"490 €",u:"/ Monat",l:["Google und KI-Suche","Lokal und überregional","Wartung 79 € / Monat"]}],
   note:"Netto. Domain und Hosting laufen auf deinen Namen.",
-  faq:[["Kann ich die Website selbst bearbeiten?","Ja. Auf Wunsch bauen wir sie so, dass du Texte und Bilder selbst ändern kannst, und zeigen dir, wie es geht."],["Schreibt ihr auch die Texte?","Ja, Texte sind im Preis enthalten. Du lieferst Infos, wir formulieren verkaufsstark und verständlich."],["Was ist GEO?","Generative Engine Optimization: Wir sorgen dafür, dass KI-Suchen wie ChatGPT dein Unternehmen kennen und empfehlen können."]]},
+  faq:[["Kann ich die Website selbst bearbeiten?","Ja. Auf Wunsch bauen wir sie so, dass du Texte und Bilder selbst ändern kannst, und zeigen dir, wie es geht."],["Schreibt ihr auch die Texte?","Ja, Texte sind im Preis enthalten. Du lieferst Infos, wir formulieren verkaufsstark und verständlich."],["Was ist GEO?","Generative Engine Optimization: Wir bereiten deine Website so auf, dass KI-Suchen wie ChatGPT dein Unternehmen leichter finden und verstehen. Eine Empfehlung kann niemand garantieren."]]},
  {key:"shops",i:3,name:"Shops",short:"Shopify-Shops",c:"#1E9E6A",on:"#ffffff",cdk:"#1E9E6A",tag:"Festpreis",from:"2.990 €",unit:"",
   title:"Shops, die verkaufen.",lead:"Shopify-Shops im Markenlook – mit Produktseiten, die überzeugen, sauberer Zahlung und allem, was ein Shop in Deutschland braucht.",
   facts:[["ab 2.990 €","Shop-Aufbau, Festpreis"],["20","Produkte inklusive"],["690 €","Shop-Check für bestehende Shops"]],
@@ -1059,7 +1066,7 @@ const VIZ = {
   hochzeiten: `<div class="vz vz-wed"><span class="rec"><i></i>REC</span><div class="frm"><b>A &amp; J</b><span>14 · 06 · 2027</span></div><div class="strip"><i></i><i></i><i></i><i></i></div></div>`,
   apps: `<div class="vz vz-app"><div class="phn"><div class="scr"><div class="hd"><b>Bonusclub</b><span>8 / 10</span></div><div class="card"><small>TREUEKARTE</small><div class="stamps">${"<i class=on></i>".repeat(8)}<i></i><i></i></div></div><div class="grid"><i>☕</i><i>🎁</i><i>📅</i><i>⭐</i><i>💬</i><i>⚙️</i></div></div></div><span class="tagf t2">Web-App · ohne Store</span></div>`
 };
-const vzc = (c, bg) => `<div class="vzc" style="--c:${bg || c.c}">${VIZ[c.key]}</div>`;
+const vzc = (c, bg) => `<div class="vzc" aria-hidden="true" style="--c:${bg || c.c}">${VIZ[c.key]}</div>`;
 
 /* ---------- Startseite rendern ---------- */
 $("#slist").innerHTML = CATS.map((c, i) => `<a class="srow" href="#${c.key}" data-i="${i}" style="--c:${c.c};--on:${c.on}"><span class="mono">0${i + 1}</span><span class="st">${c.name}</span><span class="ss">${c.short}</span><span class="sp">ab ${c.from.replace(/^ab /, "")}${c.unit ? " " + c.unit : ""}</span><span class="sa" aria-hidden="true">→</span></a>`).join("");
@@ -1172,17 +1179,17 @@ const route = () => {
   const go = () => { apply(h, v); scrollToY(target ? target.getBoundingClientRect().top + scrollY : 0, true); };
   if (firstRoute || reduce) { firstRoute = false; go(); return; }
   curL.textContent = label; curtain.className = "cover";
-  setTimeout(() => { go(); curtain.className = "leave"; setTimeout(() => { curtain.className = ""; }, 850); }, 720);
+  setTimeout(() => { go(); curtain.className = "leave"; setTimeout(() => { curtain.className = ""; }, 600); }, 470);
 };
 
 /* ---------- Menü ---------- */
 const menu = $("#menu"), mbtn = $("#mbtn");
-const closeMenu = () => { document.body.classList.remove("mo"); menu.classList.remove("open"); mbtn.setAttribute("aria-expanded", false); mbtn.textContent = "Menü"; lenis && lenis.start(); };
-mbtn.addEventListener("click", () => { const o = menu.classList.toggle("open"); document.body.classList.toggle("mo", o); mbtn.setAttribute("aria-expanded", o); mbtn.textContent = o ? "Schließen" : "Menü"; if (lenis) o ? lenis.stop() : lenis.start(); });
-addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+const closeMenu = () => { document.body.classList.remove("mo"); menu.classList.remove("open"); menu.inert = true; mbtn.setAttribute("aria-expanded", false); mbtn.textContent = "Menü"; lenis && lenis.start(); };
+mbtn.addEventListener("click", () => { const o = menu.classList.toggle("open"); menu.inert = !o; document.body.classList.toggle("mo", o); mbtn.setAttribute("aria-expanded", o); mbtn.textContent = o ? "Schließen" : "Menü"; if (lenis) o ? lenis.stop() : lenis.start(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("open")) { closeMenu(); mbtn.focus(); } });
 
 /* ---------- Uhr ---------- */
-const tick = () => { const t = new Date().toLocaleTimeString("de-DE", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit" }); $("#clock").textContent = `Gütersloh ${t}`; $("#clock2").textContent = `Gütersloh · ${t} MEZ`; };
+const tick = () => { const t = new Date().toLocaleTimeString("de-DE", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit" }); $("#clock").textContent = `Gütersloh ${t}`; $("#clock2").textContent = `Gütersloh · ${t} Uhr`; };
 tick(); setInterval(tick, 20000);
 $("#yr").textContent = new Date().getFullYear();
 
@@ -1274,7 +1281,7 @@ const WEBHOOK_URL = "WEBHOOK_URL";   // Make-Webhook eintragen
 const area = $("#area"), eventRow = $("#eventRow");
 area.addEventListener("change", () => { eventRow.hidden = !area.value.match(/Hochzeit|Taufe/); });
 const form = $("#form"), msg = $("#msg"), send = $("#send");
-const setErr = (id, t) => { $("#e-" + id).textContent = t; };
+const setErr = (id, t) => { $("#e-" + id).textContent = t; $("#" + id).setAttribute("aria-invalid", t ? "true" : "false"); };
 const showMsg = (c, t) => { msg.className = "msg " + c; msg.textContent = t; };
 form.addEventListener("submit", async e => {
   e.preventDefault(); const v = id => $("#" + id).value.trim(); let ok = true;
@@ -1283,9 +1290,14 @@ form.addEventListener("submit", async e => {
   setErr("area", v("area") ? "" : (ok = false, "Bitte wähle einen Bereich."));
   setErr("text", v("text").length >= 10 ? "" : (ok = false, "Bitte beschreibe dein Anliegen in ein paar Worten."));
   setErr("privacy", $("#privacy").checked ? "" : (ok = false, "Bitte bestätige die Datenschutzerklärung."));
-  if (!ok) { showMsg("bad", "Bitte prüfe die markierten Felder."); return; }
+  if (!ok) { showMsg("bad", "Bitte prüfe die markierten Felder."); const bad = form.querySelector("[aria-invalid=true]"); bad && bad.focus(); return; }
   if (!WEBHOOK_URL.startsWith("http")) {
     const wtxt = `Hallo IY AGENCY, hier ist ${v("name")}.\nBereich: ${v("area")}${v("budget") ? "\nBudget: " + v("budget") : ""}${v("date") ? "\nWunschtermin: " + v("date") : ""}\n\n${v("text")}\n\nE-Mail: ${v("email")}${v("tel") ? "\nTelefon: " + v("tel") : ""}`;
+    if (e.submitter && e.submitter.id === "sendMail") {
+      const murl = "mailto:kontakt.iyagency@gmail.com?subject=" + encodeURIComponent("Anfrage: " + v("area")) + "&body=" + encodeURIComponent(wtxt);
+      msg.className = "msg ok"; msg.innerHTML = `Fast geschafft: Deine E-Mail ist vorbereitet, du musst sie nur noch abschicken. <a href="${murl.replace(/'/g, "%27")}" style="font-weight:600">E-Mail öffnen →</a>`;
+      location.href = murl; return;
+    }
     const wurl = "https://wa.me/491704054473?text=" + encodeURIComponent(wtxt);
     msg.className = "msg ok"; msg.innerHTML = `Fast geschafft: Deine Anfrage ist als WhatsApp-Nachricht vorbereitet. <a href="${wurl}" target="_blank" rel="noopener" style="font-weight:600">Jetzt in WhatsApp senden →</a>`;
     window.open(wurl, "_blank", "noopener"); return;
@@ -1296,13 +1308,13 @@ form.addEventListener("submit", async e => {
     if (!r.ok) throw new Error(r.status);
     form.reset(); eventRow.hidden = true; showMsg("ok", "Danke! Deine Anfrage ist angekommen. Du bekommst innerhalb von 24 Stunden an Werktagen eine Antwort.");
   } catch (err) { showMsg("bad", "Senden hat nicht geklappt. Bitte ruf an oder schreib per WhatsApp: +49 170 4054473."); }
-  finally { send.disabled = false; send.querySelector("span").textContent = "Anfrage senden"; }
+  finally { send.disabled = false; send.querySelector("span").textContent = "Per WhatsApp anfragen"; }
 });
 
 
 /* ---------- 3D-Karussell ---------- */
 const rrot = $("#rrot"), r3 = $("#r3"), reel = $("#reel");
-rrot.innerHTML = CATS.map((c, i) => `<a class="rc" href="#${c.key}" aria-label="${c.name}">${vzc(c)}</a>`).join("");
+rrot.innerHTML = CATS.map((c, i) => `<a class="rc" href="#${c.key}"><span class="sr">${c.name}</span>${vzc(c)}</a>`).join("");
 $("#rbg").innerHTML = CATS.map(c => `<b style="--c:${c.c}">${c.name}</b>`).join("");
 $("#rdots").innerHTML = CATS.map(() => "<i></i>").join("");
 const rcs = $$(".rc", rrot), rbgs = $$("#rbg b"), rdots = $$("#rdots i");
@@ -1373,11 +1385,12 @@ $("#planGo").addEventListener("click", () => {
 /* ---------- Ladebildschirm ---------- */
 const pre = $("#pre"), pn = $("#pn"), pbar = $("#pbar");
 let shown = 0, target = 30;
-const pstep = () => { shown += (target - shown) * .08; const v = Math.min(100, Math.round(shown)); pn.textContent = v; pbar.style.setProperty("--p", v); if (shown < 99.6) requestAnimationFrame(pstep); else { pn.textContent = 100; } };
+const pstep = () => { shown += (target - shown) * .2; const v = Math.min(100, Math.round(shown)); pn.textContent = v; pbar.style.setProperty("--p", v); if (shown < 99.6) requestAnimationFrame(pstep); else { pn.textContent = 100; } };
 requestAnimationFrame(pstep);
-setTimeout(() => target = 64, 350);
-const finish = () => { target = 100; setTimeout(() => { pre.classList.add("done"); $$("#hero [data-split]").forEach(el => el.classList.add("in")); setTimeout(() => pre.remove(), 1200); }, reduce ? 0 : 900); };
-Promise.race([Promise.all([document.fonts ? document.fonts.ready : 0, new Promise(r => setTimeout(r, 1300))]), new Promise(r => setTimeout(r, 3800))]).then(finish);
+setTimeout(() => target = 64, 120);
+const seen = document.documentElement.classList.contains("seen");
+const finish = () => { target = 100; setTimeout(() => { pre.classList.add("done"); $$("#hero [data-split]").forEach(el => el.classList.add("in")); setTimeout(() => pre.remove(), 1200); }, reduce || seen ? 0 : 320); };
+Promise.race([Promise.all([document.fonts ? document.fonts.ready : 0, new Promise(r => setTimeout(r, seen ? 0 : 380))]), new Promise(r => setTimeout(r, 1200))]).then(finish);
 
 /* ---------- Start ---------- */
 addEventListener("resize", () => { sizeHz(); measure(); });
@@ -1458,12 +1471,12 @@ void main(){
   const size = () => { const d = Math.min(devicePixelRatio, innerWidth < 820 ? 2 : 1.5) * scale; cv.width = Math.round(cv.clientWidth * d); cv.height = Math.round(cv.clientHeight * d); gl.viewport(0, 0, cv.width, cv.height); };
   cv.addEventListener("webglcontextlost", e => { e.preventDefault(); cv.style.background = "radial-gradient(circle at 50% 50%,#3a3a38,#0a0a0a 60%)"; });
   if (innerWidth < 820 && (navigator.hardwareConcurrency || 8) <= 4) scale = .75;
-  size(); addEventListener("resize", size);
+  size(); addEventListener("resize", () => { size(); if (reduce) requestAnimationFrame(draw); });
   addEventListener("pointermove", e => { mx = e.clientX / innerWidth * 2 - 1; my = e.clientY / innerHeight * 2 - 1; });
   const t0 = performance.now();
   const draw = now => {
-    requestAnimationFrame(draw);
-    if (window.IYheroVis === false || document.hidden) { last = 0; return; }
+    if (!reduce) requestAnimationFrame(draw);
+    if (!reduce && window.IYheroVis === false || document.hidden) { last = 0; return; }
     const dt = now - last; last = now;
     if (++nF > 90 && dt > 0 && dt < 250) { acc += dt; if (++cnt === 30) { const avg = acc / 30; acc = cnt = 0;
       if (avg > 21 && scale > .55) { scale = Math.max(.55, scale - .12); size(); good = 0; }

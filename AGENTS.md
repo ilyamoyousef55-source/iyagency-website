@@ -15,6 +15,8 @@ Sie ist öffentlich. Keine internen Informationen eintragen.
   - `app-entwickeln-lassen/`
   - `hochzeitsvideograf-guetersloh/`
   - `fotoshooting-guetersloh/`
+- Leistungsseiten teilen sich denselben Aufbau. Layout-Änderungen immer auf allen sechs Seiten gleich machen
+- `404.html`: Fehlerseite, `og-iy-agency.jpg`: Vorschaubild beim Teilen
 - Medien: `videos/` (MP4 mit gleichnamigem JPG), `team/`, `fonts/`
 
 ## Design
@@ -53,3 +55,5 @@ Sie ist öffentlich. Keine internen Informationen eintragen.
 Offene Aufgaben hier als `- [ ]` eintragen, erledigte als `- [x]` mit Datum.
 
 - [x] 2026-12-21: Erste Prüfung durch ChatGPT, Punkte am Code und im Browser gegengeprüft
+- [x] 2026-12-21: Leistungsseiten neu aufgebaut (Menü, Bewegtbild, Paket-Anfragen, Kontaktleiste am Handy), Startseite schneller und besser bedienbar
+- [ ] Zweite Prüfung durch ChatGPT/Codex: alle Seiten nach dem Umbau gegenlesen, Schwerpunkt Verständlichkeit, Vertrauen und Weg zur Anfrage
