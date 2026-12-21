@@ -52,4 +52,4 @@ Sie ist öffentlich. Keine internen Informationen eintragen.
 
 Offene Aufgaben hier als `- [ ]` eintragen, erledigte als `- [x]` mit Datum.
 
-- [ ] Erste Prüfung durch ChatGPT/Codex: alle Seiten auf Fehler, Ladezeit, Handy-Ansicht und Verständlichkeit prüfen
+- [x] 2026-12-21: Erste Prüfung durch ChatGPT, Punkte am Code und im Browser gegengeprüft
