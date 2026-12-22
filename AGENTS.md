@@ -56,4 +56,5 @@ Offene Aufgaben hier als `- [ ]` eintragen, erledigte als `- [x]` mit Datum.
 
 - [x] 2026-12-21: Erste Prüfung durch ChatGPT, Punkte am Code und im Browser gegengeprüft
 - [x] 2026-12-21: Leistungsseiten neu aufgebaut (Menü, Bewegtbild, Paket-Anfragen, Kontaktleiste am Handy), Startseite schneller und besser bedienbar
-- [ ] Zweite Prüfung durch ChatGPT/Codex: alle Seiten nach dem Umbau gegenlesen, Schwerpunkt Verständlichkeit, Vertrauen und Weg zur Anfrage
+- [x] 2026-12-22: Zweite Prüfung durch ChatGPT, berechtigte Punkte auf Werbeagentur- und Fotoshooting-Seite umgesetzt
+- [ ] Echte Projekte als Referenzen ergänzen (Material und Kundenfreigabe von Ilyamo)
