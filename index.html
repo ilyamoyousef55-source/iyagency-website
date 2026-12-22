@@ -1397,6 +1397,14 @@ addEventListener("resize", () => { sizeHz(); measure(); });
 document.fonts && document.fonts.ready.then(() => { sizeHz(); measure(); });
 addEventListener("popstate", route);
 startLenis();
+/* Direktlinks (z. B. /#kontakt): Position nachziehen, bis Layout und Schriften stehen */
+if (location.hash) {
+  let hands = false; const mine = () => { hands = true; }, h0 = location.hash;
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach(n => addEventListener(n, mine, { once: true, passive: true }));
+  const fix = () => { if (hands || location.hash !== h0 || current !== "home") return; const t = document.getElementById(decodeURIComponent(h0.slice(1))); if (!t) return; const y = t.getBoundingClientRect().top + scrollY - 80; if (Math.abs(y - scrollY) > 60) { lenis && lenis.resize(); scrollToY(y, true); } };
+  document.fonts && document.fonts.ready.then(() => setTimeout(fix, 60));
+  addEventListener("load", () => [60, 400, 1000, 1800].forEach(d => setTimeout(fix, d)));
+}
 document.addEventListener("click", e => { const a = e.target.closest("a[href^='#']"); if (!a || e.metaKey || e.ctrlKey) return; e.preventDefault(); const h = a.getAttribute("href"); if (h !== location.hash) history.pushState(null, "", h); route(); });
 route(); measure(); sizeHz();
 requestAnimationFrame(loop);
