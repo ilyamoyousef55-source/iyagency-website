@@ -493,6 +493,7 @@ function draw(dt) {
 
 let last = performance.now(), acc = 0;
 renderer.setAnimationLoop(now => {
+  if (!items) { last = now; return; } // erst zeichnen, wenn Schrift und Szene fertig sind
   const dt = Math.min(.1, (now - last) / 1000);
   last = now; acc += dt;
   while (acc >= 1 / 60) { step(1 / 60); acc -= 1 / 60; }
