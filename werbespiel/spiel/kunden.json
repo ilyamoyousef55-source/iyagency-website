@@ -1,0 +1,9 @@
+{
+  "demo": {
+    "demo": true,
+    "spiel": { "name": "Pizzeria Bella", "kind": "pizza", "c1": "#c8321f", "c2": "#1f7a4d", "gift": "Gratis Getränk", "goal": 15 },
+    "gueltigTage": 14,
+    "sperreTage": 7,
+    "bedingungen": "Dies ist eine Demo mit einem erfundenen Betrieb. Der Gewinn kann nicht eingelöst werden.\nIm echten Spiel stehen hier Veranstalter, Zeitraum, Gewinn und die Regeln zum Einlösen."
+  }
+}
