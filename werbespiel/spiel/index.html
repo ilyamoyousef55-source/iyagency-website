@@ -57,7 +57,8 @@ button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 fieldset{border:0;margin:0;padding:0}
 #form{display:grid;gap:14px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-#kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#kinds{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+#kinds label{grid-column:span 2}#kinds label:nth-child(n+4){grid-column:span 3}
 #kinds label{margin:0;position:relative}
 #kinds input{position:absolute;opacity:0;inset:0}
 #kinds span{display:grid;place-items:center;min-height:46px;border:2px solid #111;border-radius:6px;font-size:15px;cursor:pointer}
@@ -91,7 +92,6 @@ fieldset{border:0;margin:0;padding:0}
       <label><input type="radio" name="kind" id="k-torte" value="torte"><span>Torte</span></label>
       <label><input type="radio" name="kind" id="k-paket" value="paket"><span>Paket</span></label>
       <label><input type="radio" name="kind" id="k-box" value="box"><span>Container</span></label>
-      <label><input type="radio" name="kind" id="k-shisha" value="shisha"><span>Shisha</span></label>
       <label><input type="checkbox" id="night"><span>Abend</span></label>
     </div></fieldset>
     <div class="two"><div><label for="c1">Hauptfarbe</label><input id="c1" type="color" value="#c8321f"></div><div><label for="c2">Zweitfarbe</label><input id="c2" type="color" value="#1f7a4d"></div></div>
@@ -121,7 +121,7 @@ if (gastId) {
   try { gast = (await (await fetch('kunden.json', { cache: 'no-cache' })).json())[gastId] || null; } catch {}
   if (gast) Object.assign(cfg, { night: false }, gast.spiel);
 }
-if (!KINDS[cfg.kind]) cfg.kind = 'pizza';
+if (!$('k-' + cfg.kind)) cfg.kind = 'pizza';
 let H = KINDS[cfg.kind].h;
 const lum = c => { const n = parseInt(c.slice(1), 16); return (.299 * (n >> 16) + .587 * (n >> 8 & 255) + .114 * (n & 255)) / 255; };
 const onCol = c => lum(c) > .6 ? '#111111' : '#ffffff';
